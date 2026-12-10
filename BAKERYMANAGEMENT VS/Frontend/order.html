@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Crumbs | Place Order</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f3ed;
+            color: #3d2b22;
+        }
+
+        header {
+            height: 75px;
+            background: #fffaf5;
+            border-bottom: 1px solid #eadfd5;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 60px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #3d2b22;
+            margin-left: 28px;
+            font-size: 15px;
+        }
+
+        .page {
+            min-height: calc(100vh - 125px);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 50px 20px;
+        }
+
+        .order-box {
+            width: 480px;
+            background: white;
+
+            padding: 40px;
+
+            border: 1px solid #eadfd5;
+            border-radius: 10px;
+
+            box-shadow: 0 10px 25px rgba(60, 40, 30, 0.08);
+        }
+
+        .order-box h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .order-box .subtitle {
+            text-align: center;
+            color: #6d5a50;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 12px;
+
+            border: 1px solid #d8c9bd;
+            border-radius: 5px;
+
+            margin-bottom: 20px;
+
+            font-size: 15px;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #8b6b5c;
+        }
+
+        .submit-button {
+            width: 100%;
+
+            padding: 13px;
+
+            border: none;
+            border-radius: 5px;
+
+            background: #3d2b22;
+            color: white;
+
+            font-size: 15px;
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        .submit-button:hover {
+            background: #594035;
+        }
+
+        .back {
+            display: block;
+            text-align: center;
+
+            margin-top: 20px;
+
+            color: #3d2b22;
+            text-decoration: none;
+
+            font-size: 14px;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+
+            background: #3d2b22;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 0 25px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .order-box {
+                width: 100%;
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        Sweet Crumbs
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="customer.html">Customer</a>
+        <a href="admin.html">Admin</a>
+        <a href="delivery.html">Delivery</a>
+    </nav>
+
+</header>
+
+
+<section class="page">
+
+    <div class="order-box">
+
+        <h1>Place Your Order</h1>
+
+        <p class="subtitle">
+            Enter your details and select your bakery item.
+        </p>
+
+
+        <form>
+
+            <label for="customerName">
+                Customer Name
+            </label>
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label for="product">
+                Select Product
+            </label>
+
+            <select id="product" required>
+
+                <option value="">
+                    Select a product
+                </option>
+
+                <option value="Chocolate Cake">
+                    Chocolate Cake - ₹450
+                </option>
+
+                <option value="Black Forest Cake">
+                    Black Forest Cake - ₹500
+                </option>
+
+                <option value="Bread">
+                    Bread - ₹50
+                </option>
+
+                <option value="Cookies">
+                    Cookies - ₹120
+                </option>
+
+                <option value="Donut">
+                    Donut - ₹60
+                </option>
+
+            </select>
+
+
+            <label for="quantity">
+                Quantity
+            </label>
+
+            <input
+                type="number"
+                id="quantity"
+                min="1"
+                placeholder="Enter quantity"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="submit-button"
+            >
+                Confirm Order
+            </button>
+
+        </form>
+
+
+        <a href="customer.html" class="back">
+            ← Back to Products
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 Sweet Crumbs | Customer Portal
+</footer>
+
+</body>
+</html>

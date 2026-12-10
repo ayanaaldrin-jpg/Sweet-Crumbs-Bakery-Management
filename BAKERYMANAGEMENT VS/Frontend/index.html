@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Sweet Crumbs Bakery Management System</title>
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-color: #f8f3ed;
+        color: #3d2b1f;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* HEADER */
+
+    header {
+        background-color: #5a3825;
+        color: white;
+        padding: 20px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    .system-name {
+        font-size: 15px;
+        opacity: 0.9;
+    }
+
+    /* HERO SECTION */
+
+    .hero {
+        text-align: center;
+        padding: 70px 20px 40px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+        color: #5a3825;
+    }
+
+    .hero p {
+        font-size: 18px;
+        color: #6b584b;
+        max-width: 600px;
+        margin: auto;
+        line-height: 1.6;
+    }
+
+    /* PORTAL SECTION */
+
+    .portal-section {
+        flex: 1;
+        padding: 30px 70px 70px;
+    }
+
+    .portal-section h2 {
+        text-align: center;
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+
+    .portals {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .portal-card {
+        background-color: white;
+        padding: 35px 25px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        transition: 0.3s;
+    }
+
+    .portal-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    .portal-card h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+        color: #5a3825;
+    }
+
+    .portal-card p {
+        color: #6b584b;
+        line-height: 1.6;
+        margin-bottom: 25px;
+        min-height: 75px;
+    }
+
+    .portal-btn {
+        display: inline-block;
+        text-decoration: none;
+        background-color: #5a3825;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 6px;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    .portal-btn:hover {
+        background-color: #7a4d32;
+    }
+
+    /* FOOTER */
+
+    footer {
+        background-color: #5a3825;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: auto;
+    }
+
+    /* RESPONSIVE DESIGN */
+
+    @media (max-width: 850px) {
+
+        .portals {
+            grid-template-columns: 1fr;
+        }
+
+        header {
+            padding: 20px;
+        }
+
+        .portal-section {
+            padding: 30px 25px 60px;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+        }
+
+    }
+
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        Sweet Crumbs Bakery
+    </div>
+
+    <div class="system-name">
+        Bakery Order Management System
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <h1>Welcome to Sweet Crumbs Bakery</h1>
+
+    <p>
+        A complete Bakery Order Management System designed to manage
+        customers, bakery products, orders, and deliveries efficiently.
+    </p>
+
+</section>
+
+
+<!-- PORTAL SELECTION -->
+
+<section class="portal-section">
+
+    <h2>Select Your Portal</h2>
+
+    <div class="portals">
+
+
+        <!-- CUSTOMER -->
+
+        <div class="portal-card">
+
+            <h3>Customer</h3>
+
+            <p>
+                Browse bakery products, place orders,
+                track your order status, and manage your orders.
+            </p>
+
+ <a href="login.html?role=customer" class="portal-btn">
+    Enter Customer Portal
+</a>
+
+        </div>
+
+
+        <!-- ADMIN -->
+
+        <div class="portal-card">
+
+            <h3>Admin</h3>
+
+            <p>
+                Manage bakery products, customer orders,
+                stock details, and product expiry information.
+            </p>
+
+<a href="login.html?role=admin" class="portal-btn">
+    Enter Admin Portal
+</a>
+
+        </div>
+
+
+        <!-- DELIVERY -->
+
+        <div class="portal-card">
+
+            <h3>Delivery</h3>
+
+            <p>
+                View assigned orders, manage deliveries,
+                and update delivery status.
+            </p>
+
+<a href="login.html?role=delivery" class="portal-btn">Enter Delivery Portal</a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        Sweet Crumbs Bakery Management System
+    </p>
+
+</footer>
+```
+
+</body>
+</html>
